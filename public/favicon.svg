@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="102 102 308 308" fill="none">
+  <defs>
+    <linearGradient id="ringGrad" x1="110" y1="70" x2="385" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#85FAFF"/>
+      <stop offset="40%" stop-color="#1BD6FF"/>
+      <stop offset="78%" stop-color="#0A63DC"/>
+      <stop offset="100%" stop-color="#0A2177"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="115" y1="355" x2="380" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A2E97"/>
+      <stop offset="55%" stop-color="#15CEFF"/>
+      <stop offset="100%" stop-color="#DFFFFF"/>
+    </linearGradient>
+    
+    <mask id="ringMask" maskUnits="userSpaceOnUse" x="0" y="0" width="2000" height="2000">
+      <rect width="2000" height="2000" fill="black"/>
+      <g transform="rotate(-18 256 256)">
+        <ellipse cx="256" cy="256" rx="122" ry="152" fill="white"/>
+        <ellipse cx="256" cy="256" rx="63" ry="94" fill="black"/>
+      </g>
+    </mask>
+    
+  </defs>
+  <g mask="url(#ringMask)">
+    <rect width="512" height="512" fill="url(#ringGrad)"/>
+    <path d="M 84 287 C 151 375, 259 364, 333 283 C 374 236, 402 204, 434 160 L 434 434 L 78 434 Z" fill="url(#waveGrad)" opacity="0.96"/>
+    <path d="M 109 334 C 191 414, 277 393, 347 317 C 385 276, 406 248, 423 227" fill="none" stroke="#F4FFFF" stroke-width="15" stroke-linecap="round" opacity="0.78"/>
+  </g>
+  <g transform="rotate(-18 256 256)">
+    <ellipse cx="256" cy="256" rx="122" ry="152" fill="none" stroke="#8EF6FF" stroke-width="5" opacity="0.8"/>
+  </g>
+</svg>
