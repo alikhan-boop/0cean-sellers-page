@@ -1,5 +1,38 @@
 name: sellers-page-0cean
 region: nyc
+domains:
+  - domain: try0cean.com
+    type: PRIMARY
+  - domain: www.try0cean.com
+    type: ALIAS
+  - domain: join0cean.com
+    type: ALIAS
+  - domain: www.join0cean.com
+    type: ALIAS
+  - domain: sellon0cean.com
+    type: ALIAS
+  - domain: www.sellon0cean.com
+    type: ALIAS
+  - domain: hello0cean.com
+    type: ALIAS
+  - domain: www.hello0cean.com
+    type: ALIAS
+  - domain: 0ceanhq.com
+    type: ALIAS
+  - domain: www.0ceanhq.com
+    type: ALIAS
+  - domain: go0cean.com
+    type: ALIAS
+  - domain: www.go0cean.com
+    type: ALIAS
+  - domain: use0cean.com
+    type: ALIAS
+  - domain: www.use0cean.com
+    type: ALIAS
+  - domain: sailmarketslab.co
+    type: ALIAS
+  - domain: www.sailmarketslab.co
+    type: ALIAS
 static_sites:
   - name: page
     environment_slug: html
