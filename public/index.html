@@ -55,7 +55,7 @@ footer p { margin: 0; } footer a { color: var(--brand-ink); margin-right: 16px; 
       <p class="eyebrow">For sellers on Amazon, Etsy and eBay</p>
       <h1>Be found by <span>AI shoppers.</span></h1>
       <p class="lead">People now ask AI assistants what to buy. Once your shop takes card payments (a few minutes on Stripe), the AI agents that shop through 0cean can find your products and open the purchase, and the buyer pays you straight to your own Stripe. Listing costs nothing. You name what you get, and get all of it: on a sale paid here the 0cean fee is inside the price buyers see.</p>
-      <a class="go" id="go" href="https://get0cean.com/sell">Open your shop</a>
+      <a class="go" id="go" href="https://get0cean.com/sell/start">Open your shop</a>
       <ul class="facts">
         <li><b>More</b> left to you than on Amazon or eBay</li>
         <li><b>Paid to you</b> on your own Stripe</li>
@@ -82,9 +82,10 @@ footer p { margin: 0; } footer a { color: var(--brand-ink); margin-right: 16px; 
   </div>
 </footer>
 <script>
-// The letter's label goes on with its reader: try0cean.com/?m=us-dec-1.a opens get0cean.com/sell?m=us-dec-1.a
+// The letter's label goes on with its reader: try0cean.com/?m=us-dec-1.a opens get0cean.com/sell/start?m=us-dec-1.a,
+// where a seller starts with an e-mail address, from a phone too.
 const m = new URLSearchParams(location.search).get("m");
-if (m && /^[A-Za-z0-9._-]{1,64}$/.test(m)) document.getElementById("go").href = "https://get0cean.com/sell?m=" + encodeURIComponent(m);
+if (m && /^[A-Za-z0-9._-]{1,64}$/.test(m)) document.getElementById("go").href = "https://get0cean.com/sell/start?m=" + encodeURIComponent(m);
 </script>
 </body>
 </html>
