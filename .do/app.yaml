@@ -41,6 +41,14 @@ static_sites:
       repo_clone_url: https://github.com/alikhan-boop/0cean-sellers-page.git
     source_dir: /public
     index_document: index.html
-    error_document: index.html
-    routes:
-      - path: /
+    # Every address is the page, answered 200: /c/<code>, a store's owner's short link from a letter (0cean
+    # docs/CLAIM.md "Short links"), is the page of a shop that is ready, with a button on to get0cean.com/c/<code>.
+    # A page and not a redirect: mail scanners follow redirects, and the letter's own site is all they find.
+    catchall_document: index.html
+ingress:
+  rules:
+    - match:
+        path:
+          prefix: /
+      component:
+        name: page
