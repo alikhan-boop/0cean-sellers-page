@@ -6,6 +6,8 @@ A store's owner's short link from a letter, `/c/<code>` on any of the page's dom
 
 `/ai` is a page of its own for the letters to brands since 23 December 2026 (`public/ai/index.html`, the CEO's): its button opens [get0cean.com/sell/ai](https://get0cean.com/sell/ai), with the same label `m`.
 
+`/amazon` is a page of its own for the letters to Amazon sellers, which go out on 28 December 2026 at the earliest (`public/amazon/index.html`, the CEO's, Trello №186): its button opens [get0cean.com/sell/ai](https://get0cean.com/sell/ai) too, with the same label `m`. It quotes amazon.com/robots.txt as it was on 23 December 2026.
+
 The page is `public/index.html`. It loads nothing from anywhere else. The typeface is Geist, under the SIL Open Font License (`public/OFL.txt`).
 
 7BE Inc., 2055 Limestone Rd Ste 200-C, Wilmington, DE 19808, USA
