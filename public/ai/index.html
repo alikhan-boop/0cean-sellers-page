@@ -54,5 +54,27 @@ footer p { margin: 0; } footer a { color: var(--brand-ink); margin-right: 16px; 
 const m = new URLSearchParams(location.search).get("m");
 if (m && /^[A-Za-z0-9._-]{1,64}$/.test(m)) document.getElementById("go").href = "https://get0cean.com/sell/ai?m=" + encodeURIComponent(m);
 </script>
+<script>
+// How often this page is opened by a letter's label, and its button pressed: two numbers for the label and the day at
+// get0cean.com (0cean docs/MAILINGS.md "The page a letter leads to first"). No cookie, nothing kept here, and where it
+// does not go nothing is said.
+(() => {
+  const label = new URLSearchParams(location.search).get("m");
+  if (!label || !/^[A-Za-z0-9._-]{1,64}$/.test(label)) return;
+  const say = (what) => {
+    try {
+      navigator.sendBeacon("https://get0cean.com/v1/letter-page", JSON.stringify({ m: label, what }));
+    } catch {}
+  };
+  const opened = () => {
+    if (document.visibilityState !== "visible") return;
+    document.removeEventListener("visibilitychange", opened);
+    say("open");
+  };
+  document.addEventListener("visibilitychange", opened);
+  opened();
+  document.getElementById("go").addEventListener("click", () => say("go"));
+})();
+</script>
 </body>
 </html>
